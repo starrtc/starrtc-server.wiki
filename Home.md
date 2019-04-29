@@ -1,1 +1,1 @@
-Welcome to the starrtc-server wiki!
+请点击右侧菜单进入相应文档。
