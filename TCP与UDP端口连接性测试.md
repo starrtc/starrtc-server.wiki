@@ -7,7 +7,11 @@ liveSrcServer:   `nc -vuz ip空格19931`;`telnet ip空格19934`,`nc -vuz ip空�
 liveVdnServer:   `nc -vuz ip空格19928`;`telnet ip空格19940`,`nc -vuz ip空格19941`,`telnet ip空格29995`<br >
 liveProxyServer: `telnet ip空格19932`
 
+阿里云安全组配置截图：
 
+![](https://raw.githubusercontent.com/elesos/image/master/aliyun-tcp.png)
+
+![](https://raw.githubusercontent.com/elesos/image/master/aliyun-udp.png)
 # TCP端口测试telnet
 如测试 22 端口的连通性：
 > telnet 127.0.0.1 22
