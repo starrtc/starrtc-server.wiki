@@ -17,6 +17,10 @@ Android端常见问题
 大图360x640, 小图180x320<br/>， BW=big width，SH=small height<br/>
 - 请问VoIP语音在通话过程中能否切换网络继续通话（WiFi切换4G 4G切换WiFi）？<br/>
  切换后端口会改变，目前没做这样的适配。
+
+- java.io.IOException: Cleartext HTTP traffic to ips2.starrtc.com not permitted<br/>
+   android9.0会出来这个问题，需要更改网络安全配置
+
 iOS端常见问题
 ---
 
