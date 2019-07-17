@@ -29,7 +29,16 @@ clang: error: linker command failed with exit code 1 (use -v to see invocation)<
 
 web端常见问题
 ---
-
+- web访问不支持http访问吗？<br/>
+这个是浏览器本身要求的，chrome不支持https。
+- 支持什么浏览器？<br/>
+目前支持chrome最新版，请升级chrome.
+- demo打不开摄像头？<br/>
+https://webrtc.github.io/samples/src/content/getusermedia/gum/  访问这个看看是不是正常。
+- 现在有安卓端和web端一对一语音通话的例子吗,web端好像只能视频通话<br/>
+没有,但是改一下代码很好实现，createStream的时候，传入一个参数，{ "video": false, "audio": { deviceId: { ideal: ["default"] } } }
+- 本地开发必须部署web服务器吗？<br/> 
+不用，可以直接拖到浏览器里面就可以测试了。
 WIN PC端常见问题
 ---
 
