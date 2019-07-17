@@ -1,5 +1,7 @@
 请点击右侧菜单进入相应文档。
 
+私有部署详细步骤
+
 - 1  下载服务端程序
 
 ` git clone https://github.com/starrtc/starrtc-server.git`
