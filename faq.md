@@ -15,7 +15,7 @@ Server端常见问题
 Android端常见问题
 ---
 - STAR_VIDEO_CONFIG_360BW_640BH_180SW_320SH 这个代表的分辨率是多少？<br/>
-大图360x640, 小图180x320<br/>， BW=big width，SH=small height<br/>
+大图360x640, 小图180x320， BW=big width，SH=small height<br/>
 - 请问VoIP语音在通话过程中能否切换网络继续通话（WiFi切换4G 4G切换WiFi）？<br/>
  切换后端口会改变，目前没做这样的适配。
 
