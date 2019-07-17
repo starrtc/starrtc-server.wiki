@@ -10,6 +10,7 @@ Server端常见问题
 ---
 - 虚拟机里面搭建的服务，无法连通。<br/>
 如果是vmware，请使用桥接网络。
+
 Android端常见问题
 ---
 - STAR_VIDEO_CONFIG_360BW_640BH_180SW_320SH 这个代表的分辨率是多少？<br/>
