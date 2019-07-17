@@ -43,7 +43,7 @@ CentOS6关闭防火墙： `service iptables stop`
 
 iOS:https://github.com/starrtc/starrtc-ios-demo 或https://gitee.com/starRTC/starrtc-ios
 
-Web（带音视频功能）：https://github.com/starrtc/starrtc-web-demo 或 https://gitee.com/starRTC/starrtc-web
+Web（带音视频功能）：https://github.com/starrtc/starrtc-web-demo 或 https://gitee.com/starRTC/starrtc-web  设置方法参见：https://docs.starrtc.com/en/docs/web-3.html
 
 web（不带音视频功能，只有im示例）：https://github.com/starrtc/starrtc-webim-demo 或https://gitee.com/starRTC/starrtc-webim
 
