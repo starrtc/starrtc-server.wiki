@@ -32,8 +32,7 @@ CentOS7关闭防火墙：`systemctl stop firewalld`， CentOS6关闭防火墙：
 
 阿里云：配置入方向规则，出方向不用配置，测试时先全部放开：即协议类型选择“全部”，授权对象填“0.0.0.0/0”（表示所有IP地址）。具体请参考：https://help.aliyun.com/document_detail/25471.html
 
-检测端口连通性：https://github.com/starrtc/starrtc-server/wiki/TCP%E4%B8%8EUDP%E7%AB%AF%E5%8F%A3%E8%BF%9E%E6%8E%A5%E6%80%A7%E6%B5%8B%E8%AF%95
-
+检测端口连通性请参考：[TCP与UDP端口连接性测试方法](https://github.com/starrtc/starrtc-server/wiki/TCP%E4%B8%8EUDP%E7%AB%AF%E5%8F%A3%E8%BF%9E%E6%8E%A5%E6%80%A7%E6%B5%8B%E8%AF%95)
 - 3 服务端部署好后，可以下载各个客户端示例程序进行测试，所有端是互通的。
 
 安卓：https://github.com/starrtc/starrtc-android-demo 或https://gitee.com/starRTC/starrtc-android   设置里面改ip
