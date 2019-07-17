@@ -2,18 +2,20 @@
 - 1 确保server端是最新版本。
 - 2 web端确保chrome浏览器为最新版本。
 
-问题反馈（请将每问答案给出），请尽量在github上提issue反馈：
-
-- 1  哪2端进行测试的，比如是Android和web互测，还是Android和iOS互测？是不是自已搭建的服务端程序？
-
+问题反馈（请将每问答案给出），请尽量在github上提issue反馈：<br/>
+- 1  哪2端进行测试的，比如是Android和web互测，还是Android和iOS互测？是不是自已搭建的服务端程序？<br/>
 - 2 如果是web端，是什么浏览器，版本是多少，是手机上的浏览器还是pc，mac上的浏览器？
 
 Server端常见问题
 ---
-
+- 虚拟机里面搭建的服务，无法连通。<br/>
+如果是vmware，请使用桥接网络。
 Android端常见问题
 ---
-
+- STAR_VIDEO_CONFIG_360BW_640BH_180SW_320SH 这个代表的分辨率是多少？<br/>
+大图360x640, 小图180x320<br/>， BW=big width，SH=small height<br/>
+- 请问VoIP语音在通话过程中能否切换网络继续通话（WiFi切换4G 4G切换WiFi）？<br/>
+ 切换后端口会改变，目前没做这样的适配。
 iOS端常见问题
 ---
 
