@@ -3,7 +3,8 @@
 `curl -sSL https://get.docker.com/ | sh`
 
 # 安装docker-enter
-`wget -P ~ https://raw.githubusercontent.com/elesos/assets/master/.bashrc_docker;          `
+`wget -P ~ https://raw.githubusercontent.com/elesos/assets/master/.bashrc_docker;  `
+
 `echo "[ -f ~/.bashrc_docker ] && . ~/.bashrc_docker" >> ~/.bashrc; source ~/.bashrc`
 
 # 运行starrtc容器
