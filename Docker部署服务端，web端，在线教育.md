@@ -34,14 +34,14 @@
 
  `./start.sh `
 
-服务端程序所在目录：/opt/nginx/html/starrtc-server
+服务端程序所在目录：/opt/nginx/html/starrtc-server （从https://gitee.com/starRTC/starrtc-server.git下载的）
 
 # 域名形式访问，以test.starrtc.com域名为例
-web示例   https://test.starrtc.com/web/   源码所在目录：/opt/nginx/html/web
+web示例   https://test.starrtc.com/web/   源码所在目录：/opt/nginx/html/web(从https://gitee.com/starRTC/starrtc-web.git下载的，如果要更新运行git pull即可)
 
-im示例：https://test.starrtc.com/im/       源码所在目录：/opt/nginx/html/im
+im示例：https://test.starrtc.com/im/       源码所在目录：/opt/nginx/html/im （从https://gitee.com/starRTC/starrtc-webim.git下载的）
 
-在线教育示例：https://test.starrtc.com/starrtc-edu/build   源码所在目录：/opt/nginx/html/starrtc-edu
+在线教育示例：https://test.starrtc.com/starrtc-edu/build   源码所在目录：/opt/nginx/html/starrtc-edu （从https://gitee.com/starRTC/starrtc-edu.git下载的）
 
 aec地址：http://test.starrtc.com/aec/eventCenter.php   暂不支持https地址。
 
