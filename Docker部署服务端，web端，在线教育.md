@@ -127,6 +127,7 @@ aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
 ` vim /opt/nginx/conf/nginx.conf 将test.starrtc.com替换成你自已的域名`
 
  `vim /opt/nginx/conf/vhosts/starrtc.conf 将test.starrtc.com替换成你自已的域名`
-重启nginx
+
+重启nginx：
 
 ` /opt/nginx/sbin/nginx -s reload`
