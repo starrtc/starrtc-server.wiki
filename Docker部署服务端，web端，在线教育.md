@@ -62,7 +62,8 @@ aec地址：http://test.starrtc.com/aec/eventCenter.php   暂不支持https地�
 文档获取：https://test.starrtc.com/aec/doc/get_doc_info.php
 
 --------------------------------------------------------------------------------
-# IP形式访问
+# IP形式访问，请将下面ip替换成你自已的ip地址
+
 web示例   https://123.103.93.74/web/
 
 im示例      https://123.103.93.74/im/
