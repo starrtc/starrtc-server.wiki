@@ -30,7 +30,7 @@
 
 服务端程序所在目录：/opt/nginx/html/starrtc-server
 
-# 域名形式访问
+# 域名形式访问，以test.starrtc.com域名为例
 web示例   https://test.starrtc.com/web/   源码所在目录：/opt/nginx/html/web
 
 im示例：https://test.starrtc.com/im/       源码所在目录：/opt/nginx/html/im
