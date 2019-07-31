@@ -1,0 +1,84 @@
+# 安装docker 
+ centos7下安装: 
+`curl -sSL https://get.docker.com/ | sh`
+
+# 安装docker-enter
+`wget -P ~ https://raw.githubusercontent.com/elesos/assets/master/.bashrc_docker;          `
+`echo "[ -f ~/.bashrc_docker ] && . ~/.bashrc_docker" >> ~/.bashrc; source ~/.bashrc`
+
+`docker pull starrtc/starrtc`
+
+`docker run -d --privileged=true -it -p 80:80 -p 443:443 -p 10086-10088:10086-10088 -p 19903-19941:19903-19941 -p 29991-29995:29991-29995 -p 19931:19931/udp -p 10086:10086/udp -p 10088:10088/udp -p 19935:19935/udp -p 19928:19928/udp -p 19941:19941/udp -p 44446:44446/udp --name starrtc  starrtc/starrtc /bin/bash`
+
+检查docker是否运行
+` docker ps -a`
+
+进入容器
+`docker-enter starrtc`
+
+启动mysql,php7,nginx
+` cd /root/`
+ `./start.sh`
+
+启动服务端程序
+` cd /opt/nginx/html/starrtc-server/web-supported/`
+ `./start.sh `
+
+服务端程序所在目录：/opt/nginx/html/starrtc-server
+
+# 域名形式访问
+web示例   https://test.starrtc.com/web/   源码所在目录：/opt/nginx/html/web
+
+im示例：https://test.starrtc.com/im/       源码所在目录：/opt/nginx/html/im
+
+在线教育示例：https://test.starrtc.com/starrtc-edu/build   源码所在目录：/opt/nginx/html/starrtc-edu
+
+aec地址：http://test.starrtc.com/aec/eventCenter.php   暂不支持https地址。
+
+数据库管理：http://test.starrtc.com/phpmyadmin/index.php 用户名root，密码password
+
+以下接口需要https访问，源码所在目录：/opt/nginx/html/aec
+
+群列表       ：https://test.starrtc.com/aec/group/list.php
+
+群成员信息：https://test.starrtc.com/aec/group/members.php
+
+列表保存    ：https://test.starrtc.com/aec/list/save.php
+
+列表删除    ：https://test.starrtc.com/aec/list/del.php
+
+列表查询    ：https://test.starrtc.com/aec/list/query.php
+
+文档上传：https://test.starrtc.com/aec/doc/upload.php
+
+文档获取：https://test.starrtc.com/aec/doc/get_doc_info.php
+
+--------------------------------------------------------------------------------
+# IP形式访问
+web示例   https://123.103.93.74/web/
+
+im示例      https://123.103.93.74/im/
+
+在线教育示例：https://123.103.93.74/starrtc-edu/build
+
+aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
+
+数据库管理：http://123.103.93.74/phpmyadmin/index.php
+
+以下接口需要https访问
+
+群列表       ：https://123.103.93.74/aec/group/list.php
+
+群成员信息：https://123.103.93.74/aec/group/members.php
+
+列表保存    ：https://123.103.93.74/aec/list/save.php
+
+列表删除    ：https://123.103.93.74/aec/list/del.php
+
+列表查询      https://123.103.93.74/aec/list/query.php
+
+文档上传  ：https://123.103.93.74/aec/doc/upload.php
+
+文档获取：https://123.103.93.74/aec/doc/get_doc_info.php
+
+
