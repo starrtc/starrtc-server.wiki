@@ -90,10 +90,12 @@ aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
 文档获取：https://123.103.93.74/aec/doc/get_doc_info.php
 
 # 问题
-*如何替换服务端证书
+* 如何替换服务端证书
+
 ` cd /opt/nginx/html/starrtc-server/web-supported/`
 
  假设你的证书为test.key和test.pem，将web-supported目录里面的所有key和pem都替换成你的key和pem，但文件名保持不变， 即：
+
 ` rm -f starchatroom.key  starmsg.key  starsrc.key  starvdn.key  starvoip.key`
 
  `cp test.key starchatroom.key`
@@ -117,9 +119,11 @@ aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
  `cp test.pem starvdn.pem`
 
  `cp test.pem starvoip.pem`
-*如何替换域名证书
+* 如何替换域名证书
+
  替换掉 /opt/nginx/conf/vhost/ 目录下的starrtc.key和starrtc.pem即可
-*如何更改为自已的域名
+* 如何更改为自已的域名
+
 ` vim /opt/nginx/conf/nginx.conf 将test.starrtc.com替换成你自已的域名`
 
  `vim /opt/nginx/conf/vhosts/starrtc.conf 将test.starrtc.com替换成你自已的域名`
