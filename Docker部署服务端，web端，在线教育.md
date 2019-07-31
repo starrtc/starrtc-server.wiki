@@ -140,7 +140,7 @@ aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
 
  百度网盘：链接：https://pan.baidu.com/s/1snj1y1NIyh3U1naN4XM8KA 提取码：e67z 
 
- 腾讯微云：
+ 腾讯微云：链接：https://share.weiyun.com/50e94QO 密码：4sfal8
 
  `tar -jxf starrtc.tar.tar.bz2`
 
