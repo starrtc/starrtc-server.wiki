@@ -2,6 +2,10 @@
  centos7下安装: 
 `curl -sSL https://get.docker.com/ | sh`
 
+# 启动docker
+`systemctl start docker.service`   
+  
+
 # 安装docker-enter
 `wget -P ~ https://raw.githubusercontent.com/elesos/assets/master/.bashrc_docker;  `
 
@@ -85,4 +89,40 @@ aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
 
 文档获取：https://123.103.93.74/aec/doc/get_doc_info.php
 
+# 问题
+*如何替换服务端证书
+` cd /opt/nginx/html/starrtc-server/web-supported/`
 
+ 假设你的证书为test.key和test.pem，将web-supported目录里面的所有key和pem都替换成你的key和pem，但文件名保持不变， 即：
+` rm -f starchatroom.key  starmsg.key  starsrc.key  starvdn.key  starvoip.key`
+
+ `cp test.key starchatroom.key`
+
+ `cp test.key starmsg.key`
+
+ `cp test.key starsrc.key `
+
+ `cp test.key starvdn.key`
+
+ `cp test.key starvoip.key`
+
+ `rm -f starchatroom.pem  starmsg.pem  starsrc.pem  starvdn.pem  starvoip.pem`
+
+ `cp test.pem starchatroom.pem`
+
+ `cp test.pem starmsg.pem`
+
+ `cp test.pem starsrc.pem`
+
+ `cp test.pem starvdn.pem`
+
+ `cp test.pem starvoip.pem`
+*如何替换域名证书
+ 替换掉 /opt/nginx/conf/vhost/ 目录下的starrtc.key和starrtc.pem即可
+*如何更改为自已的域名
+` vim /opt/nginx/conf/nginx.conf 将test.starrtc.com替换成你自已的域名`
+
+ `vim /opt/nginx/conf/vhosts/starrtc.conf 将test.starrtc.com替换成你自已的域名`
+重启nginx
+
+` /opt/nginx/sbin/nginx -s reload`
