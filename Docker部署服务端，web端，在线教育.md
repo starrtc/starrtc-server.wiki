@@ -127,14 +127,14 @@ aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
  `cp test.pem starvoip.pem`
 * 如何替换域名证书
 
- 替换掉 /opt/nginx/conf/vhost/ 目录下的starrtc.key和starrtc.pem即可
+ 替换掉 /opt/nginx/conf/vhosts/ 目录下的starrtc.key和starrtc.pem即可
 * 如何更改为自已的域名
 
 ` vim /opt/nginx/conf/nginx.conf 将test.starrtc.com替换成你自已的域名`
 
  `vim /opt/nginx/conf/vhosts/starrtc.conf 将test.starrtc.com替换成你自已的域名`
 
-重启nginx：
+然后重启nginx：
 
 ` /opt/nginx/sbin/nginx -s reload`
 
