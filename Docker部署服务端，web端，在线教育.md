@@ -32,6 +32,8 @@
 ## 启动服务端程序
 ` cd /opt/nginx/html/starrtc-server/web-supported/`
 
+启动之前先修改starrtc.conf里面的aecurl，将里面的ip修改为你自已的ip
+
  `./start.sh `
 
 服务端程序所在目录：/opt/nginx/html/starrtc-server （从  https://gitee.com/starRTC/starrtc-server.git  下载的）
