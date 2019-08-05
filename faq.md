@@ -22,6 +22,13 @@ Android端常见问题
 - java.io.IOException: Cleartext HTTP traffic to ips2.starrtc.com not permitted<br/>
    android9.0会出来这个问题，需要更改网络安全配置
 
+- 安卓端在哪里处理收到的系统消息？<br/>
+    可以把系统当作一个人,系统消息跟正常的消息一样,接收也是一样用XHChatManagerListener,onReceivedMessage
+
+- 使用SDK后,无法看到视频画面<br/>
+记得要在Manifest里设置一下,android:hardwareAccelerated=“true”
+
+
 iOS端常见问题
 ---
 - ld: 'libstarRTC.a(XHLiveManager.o)' does not contain bitcode. You must rebuild it with bitcode enabled (Xcode setting ENABLE_BITCODE), obtain an updated library from the vendor, or disable bitcode for this target. file 'libstarRTC.a' for architecture arm64
