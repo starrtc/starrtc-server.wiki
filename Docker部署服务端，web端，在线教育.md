@@ -36,12 +36,12 @@
 
  `./start.sh `
 
-服务端程序所在目录：/opt/nginx/html/starrtc-server （从  https://gitee.com/starRTC/starrtc-server.git  下载的）
+服务端程序所在目录：/opt/nginx/html/starrtc-server （从  https://gitee.com/starRTC/starrtc-server.git  下载的，如果要更新运行git pull即可）
 
 # 域名形式访问，以test.starrtc.com域名为例
 web示例   https://test.starrtc.com/web/   源码所在目录：/opt/nginx/html/web(从  https://gitee.com/starRTC/starrtc-web.git  下载的，如果要更新运行git pull即可)
 
-im示例：https://test.starrtc.com/im/       源码所在目录：/opt/nginx/html/im （从  https://gitee.com/starRTC/starrtc-webim.git  下载的）
+im示例：https://test.starrtc.com/im/       源码所在目录：/opt/nginx/html/im （从  https://gitee.com/starRTC/starrtc-webim.git  下载的，如果要更新运行git pull即可）
 
 在线教育示例：https://test.starrtc.com/starrtc-edu/build   源码所在目录：/opt/nginx/html/starrtc-edu （从 
  https://gitee.com/starRTC/starrtc-edu.git  下载的）
