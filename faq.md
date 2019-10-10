@@ -53,6 +53,11 @@ https://webrtc.github.io/samples/src/content/getusermedia/gum/  访问这个看�
 没有,但是改一下代码很好实现，createStream的时候，传入一个参数，{ "video": false, "audio": { deviceId: { ideal: ["default"] } } }
 - 本地开发必须部署web服务器吗？<br/> 
 不用，可以直接拖到浏览器里面就可以测试了。
+
+- web端只能看到自己的画面，而看不到对方的画面<br/> 
+先看控制台报不报错，然后看看你index.js里面，webrtc ip改没改，然后再检查相关端口通不通（注意有些端口是udp）。
+
+
 WIN PC端常见问题
 ---
 
