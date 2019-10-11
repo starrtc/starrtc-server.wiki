@@ -40,33 +40,33 @@
 
 服务端程序所在目录：/opt/nginx/html/starrtc-server （从  https://gitee.com/starRTC/starrtc-server.git  下载的，如果要更新运行git pull即可）
 
-# 域名形式访问，以test.starrtc.com域名为例
-web示例   https://test.starrtc.com/web/   源码所在目录：/opt/nginx/html/web(从  https://gitee.com/starRTC/starrtc-web.git  下载的，如果要更新运行git pull即可)
+# 域名形式访问，以starrtc.com域名为例
+web示例   https://www.starrtc.com/demo/web   源码所在目录：/opt/nginx/html/demo/web(从  https://gitee.com/starRTC/starrtc-web.git  下载的，如果要更新运行git pull即可)，一般只需要修改index.js文件就可以
 
-im示例：https://test.starrtc.com/im/       源码所在目录：/opt/nginx/html/im （从  https://gitee.com/starRTC/starrtc-webim.git  下载的，如果要更新运行git pull即可）
+im示例：https://www.starrtc.com/demo/im       源码所在目录：/opt/nginx/html/demo/im （从  https://gitee.com/starRTC/starrtc-webim.git  下载的，如果要更新运行git pull即可），一般只需要修改index.html就可以
 
-在线教育示例：https://test.starrtc.com/starrtc-edu/build   源码所在目录：/opt/nginx/html/starrtc-edu （从 
- https://gitee.com/starRTC/starrtc-edu.git  下载的）
+在线教育示例：https://www.starrtc.com/demo/edu   源码所在目录：/opt/nginx/html/starrtc-edu （从 
+ https://gitee.com/starRTC/starrtc-edu.git  下载的），编译后会生成build目录，然后将build目录改名（mv build edu）为edu并移动到到/opt/nginx/html/demo/目录下（mv edu /opt/nginx/html/demo）。
 
-aec地址：http://test.starrtc.com/aec/eventCenter.php   暂不支持https地址。
+aec地址：http://www.starrtc.com/aec/eventCenter.php    暂不支持https地址。源码所在目录/opt/nginx/html/aec，如果需要更新线上源码，可以从/opt/nginx/html/starrtc-server/server-api/server-api-php里面拷贝更新后最新的文件。注意log.txt和uploads目录需要自已创建并给写权限。
 
-数据库管理：http://test.starrtc.com/phpmyadmin/index.php 用户名root，密码password
+数据库管理：http://starrtc.com/phpmyadmin/index.php 用户名root，密码password
 
-以下接口需要https访问，源码所在目录：/opt/nginx/html/aec
+以下接口需要https访问，源码所在目录：/opt/nginx/html/aec，如果需要更新线上源码，可以从/opt/nginx/html/starrtc-server/server-api/server-api-php里面拷贝更新后最新的文件。
 
-群列表       ：https://test.starrtc.com/aec/group/list.php
+* 群列表       ：https://www.starrtc.com/aec/group/list.php
 
-群成员信息：https://test.starrtc.com/aec/group/members.php
+* 群成员信息：  https://www.starrtc.com/aec/group/members.php
 
-列表保存    ：https://test.starrtc.com/aec/list/save.php
+* 列表保存    ：https://www.starrtc.com/aec/list/save.php
 
-列表删除    ：https://test.starrtc.com/aec/list/del.php
+* 列表删除    ：https://www.starrtc.com/aec/list/del.php
 
-列表查询    ：https://test.starrtc.com/aec/list/query.php
+* 列表查询    ：https://www.starrtc.com/aec/list/query.php
 
-文档上传：https://test.starrtc.com/aec/doc/upload.php
+* 文档上传：  https://www.starrtc.com/aec/doc/upload.php
 
-文档获取：https://test.starrtc.com/aec/doc/get_doc_info.php
+* 文档获取：   https://www.starrtc.com/aec/doc/get_doc_info.php
 
 --------------------------------------------------------------------------------
 # IP形式访问，请将下面ip替换成你自已的ip地址
@@ -83,19 +83,19 @@ aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
 
 以下接口需要https访问
 
-群列表       ：https://123.103.93.74/aec/group/list.php
+* 群列表       ：https://123.103.93.74/aec/group/list.php
 
-群成员信息：https://123.103.93.74/aec/group/members.php
+* 群成员信息：   https://123.103.93.74/aec/group/members.php
 
-列表保存    ：https://123.103.93.74/aec/list/save.php
+* 列表保存    ：https://123.103.93.74/aec/list/save.php
 
-列表删除    ：https://123.103.93.74/aec/list/del.php
+* 列表删除    ：https://123.103.93.74/aec/list/del.php
 
-列表查询      https://123.103.93.74/aec/list/query.php
+* 列表查询      https://123.103.93.74/aec/list/query.php
 
-文档上传  ：https://123.103.93.74/aec/doc/upload.php
+* 文档上传  ： https://123.103.93.74/aec/doc/upload.php
 
-文档获取：https://123.103.93.74/aec/doc/get_doc_info.php
+* 文档获取：   https://123.103.93.74/aec/doc/get_doc_info.php
 
 # 问题
 * 如何替换服务端证书
