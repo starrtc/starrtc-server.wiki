@@ -18,6 +18,11 @@ Server端常见问题
 - 关于录制。<br/>
 两个人相互通话，会存两个视频；
 
+- starRTC与webRTC什么关系？<br/>
+ starRTC 兼容了webrtc。web客户端sdk用的webrtc，服务端自研，研究了webrtc的协议和流程，服务端自己实现了，然后可以和我们自研的其它端互联
+
+
+
 Android端常见问题
 ---
 - STAR_VIDEO_CONFIG_360BW_640BH_180SW_320SH 这个代表的分辨率是多少？<br/>
