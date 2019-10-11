@@ -52,7 +52,12 @@ win pc：https://github.com/starrtc/starrtc-windows-demo 或 https://gitee.com/s
 反馈问题前请先查阅常见问题列表：<br/>
 https://github.com/starrtc/starrtc-server/wiki/faq
 
+QQ群：807242783
 
+群人数变化情况：
+* 2019-06-16：900人
+* 2019-09-20：1500人
+* 2019-10-06：1700人
 
 
 
