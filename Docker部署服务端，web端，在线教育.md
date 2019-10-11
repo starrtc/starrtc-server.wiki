@@ -71,11 +71,11 @@ aec地址：http://www.starrtc.com/aec/eventCenter.php    暂不支持https地�
 --------------------------------------------------------------------------------
 # IP形式访问，请将下面ip替换成你自已的ip地址
 
-web示例   https://10.90.7.71/web/
+web示例   https://10.90.7.71/demo/web
 
-im示例      https://10.90.7.71/im/
+im示例      https://10.90.7.71/demo/im
 
-在线教育示例：https://10.90.7.71/starrtc-edu/build
+在线教育示例：https://10.90.7.71/demo/edu
 
 aec地址：http://10.90.7.71/aec/eventCenter.php    暂不支持https地址
 
