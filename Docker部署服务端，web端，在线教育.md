@@ -154,5 +154,12 @@ aec地址：http://10.90.7.71/aec/eventCenter.php    暂不支持https地址
 
 * 其它
 
-修改mysql密码（可选），修改后需要修改config.php文件里面mysql的密码
+修改mysql密码（可选），
+``mysql -u root -p 
+默认密码为:password
+``SET PASSWORD FOR 'root'@'localhost' = PASSWORD('这里换成你的密码');
+`FLUSH PRIVILEGES;`
+`quit;`
+修改后需要修改config.php文件里面mysql的密码
+
 
