@@ -3,8 +3,12 @@
 `curl -sSL https://get.docker.com/ | sh`
 
 # 启动docker
-`systemctl start docker.service`   
-  
+`systemctl enable docker.service`
+`systemctl start docker.service`  
+ 
+# 关闭防火墙
+`systemctl stop firewalld `
+`systemctl disable firewalld`
 
 # 安装docker-enter
 `wget -P ~ https://raw.githubusercontent.com/elesos/assets/master/.bashrc_docker;  `
@@ -71,31 +75,31 @@ aec地址：http://www.starrtc.com/aec/eventCenter.php    暂不支持https地�
 --------------------------------------------------------------------------------
 # IP形式访问，请将下面ip替换成你自已的ip地址
 
-web示例   https://10.90.7.71/demo/web
+web示例   https://123.103.93.74/demo/web
 
-im示例      https://10.90.7.71/demo/im
+im示例      https://123.103.93.74/demo/im
 
-在线教育示例：https://10.90.7.71/demo/edu
+在线教育示例：https://123.103.93.74/demo/edu
 
-aec地址：http://10.90.7.71/aec/eventCenter.php    暂不支持https地址
+aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
 
-数据库管理：http://10.90.7.71/phpmyadmin/index.php
+数据库管理：http://123.103.93.74/phpmyadmin/index.php
 
 以下接口需要https访问
 
-* 群列表       ：https://10.90.7.71/aec/group/list.php
+* 群列表       ：https://123.103.93.74/aec/group/list.php
 
-* 群成员信息：   https://10.90.7.71/aec/group/members.php
+* 群成员信息：   https://123.103.93.74/aec/group/members.php
 
-* 列表保存    ：https://10.90.7.71/aec/list/save.php
+* 列表保存    ：https://123.103.93.74/aec/list/save.php
 
-* 列表删除    ：https://10.90.7.71/aec/list/del.php
+* 列表删除    ：https://123.103.93.74/aec/list/del.php
 
-* 列表查询      https://10.90.7.71/aec/list/query.php
+* 列表查询      https://123.103.93.74/aec/list/query.php
 
-* 文档上传  ： https://10.90.7.71/aec/doc/upload.php
+* 文档上传  ： https://123.103.93.74/aec/doc/upload.php
 
-* 文档获取：   https://10.90.7.71/aec/doc/get_doc_info.php
+* 文档获取：   https://123.103.93.74/aec/doc/get_doc_info.php
 
 # 问题
 * 如何替换服务端证书
@@ -155,9 +159,9 @@ aec地址：http://10.90.7.71/aec/eventCenter.php    暂不支持https地址
 * 其它
 
 修改mysql密码（可选），
-``mysql -u root -p 
+`mysql -u root -p `
 默认密码为:password
-``SET PASSWORD FOR 'root'@'localhost' = PASSWORD('这里换成你的密码');
+`SET PASSWORD FOR 'root'@'localhost' = PASSWORD('这里换成你的密码');`
 `FLUSH PRIVILEGES;`
 `quit;`
 修改后需要修改config.php文件里面mysql的密码
