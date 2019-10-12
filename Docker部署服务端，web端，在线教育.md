@@ -110,27 +110,13 @@ aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
 
 ` rm -f starchatroom.key  starmsg.key  starsrc.key  starvdn.key  starvoip.key`
 
- `cp test.key starchatroom.key`
-
- `cp test.key starmsg.key`
-
- `cp test.key starsrc.key `
-
- `cp test.key starvdn.key`
-
- `cp test.key starvoip.key`
+ `cp test.key starchatroom.key && cp test.key starmsg.key && cp test.key starsrc.key && cp test.key starvdn.key && cp test.key starvoip.key`
 
  `rm -f starchatroom.pem  starmsg.pem  starsrc.pem  starvdn.pem  starvoip.pem`
 
- `cp test.pem starchatroom.pem`
+ `cp test.pem starchatroom.pem && cp test.pem starmsg.pem && cp test.pem starsrc.pem && cp test.pem starvdn.pem && cp test.pem starvoip.pem`
 
- `cp test.pem starmsg.pem`
 
- `cp test.pem starsrc.pem`
-
- `cp test.pem starvdn.pem`
-
- `cp test.pem starvoip.pem`
 * 如何替换域名证书
 
  替换掉 /opt/nginx/conf/vhosts/ 目录下的starrtc.key和starrtc.pem即可
