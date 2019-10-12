@@ -132,9 +132,9 @@ aec地址：http://10.90.7.71/aec/eventCenter.php    暂不支持https地址
  替换掉 /opt/nginx/conf/vhosts/ 目录下的starrtc.key和starrtc.pem即可
 * 如何更改为自已的域名
 
-` vim /opt/nginx/conf/nginx.conf 将test.starrtc.com替换成你自已的域名`
+` vim /opt/nginx/conf/nginx.conf 将starrtc.com替换成你自已的域名`
 
- `vim /opt/nginx/conf/vhosts/starrtc.conf 将test.starrtc.com替换成你自已的域名`
+ `vim /opt/nginx/conf/vhosts/starrtc.conf 将starrtc.com替换成你自已的域名`
 
 然后重启nginx：
 
