@@ -130,7 +130,7 @@ aec地址：http://123.103.93.74/aec/eventCenter.php    暂不支持https地址
 
 ` /opt/nginx/sbin/nginx -s reload`
 
-* 其它方式下载镜像
+* 其它方式下载镜像（未更新）
 
  百度网盘：链接：https://pan.baidu.com/s/1snj1y1NIyh3U1naN4XM8KA 提取码：e67z 
 
