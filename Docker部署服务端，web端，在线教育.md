@@ -3,12 +3,11 @@
 `curl -sSL https://get.docker.com/ | sh`
 
 # 启动docker
-`systemctl enable docker.service`
-`systemctl start docker.service`  
+`systemctl enable docker.service && systemctl start docker.service`
+
  
 # 关闭防火墙
-`systemctl stop firewalld `
-`systemctl disable firewalld`
+`systemctl stop firewalld && systemctl disable firewalld`
 
 # 安装docker-enter
 `wget -P ~ https://raw.githubusercontent.com/elesos/assets/master/.bashrc_docker;  `
